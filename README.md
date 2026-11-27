@@ -8,7 +8,7 @@ I build fast, practical tools for players: outfit & banner image generators, emo
 💬 Team site: [zikoboss.me/xct-xteam-website](https://zikoboss.me/xct-xteam-website/)
 ✈️ Telegram: [t.me/FZiko](https://t.me/FZiko)
 
-## 🔥 XCT — Free Fire tools
+## ○ XCT — Free Fire tools
 
 | Project | What it does |
 | --- | --- |
@@ -20,7 +20,7 @@ I build fast, practical tools for players: outfit & banner image generators, emo
 | [xct-x-team-data](https://github.com/zikoBoss/xct-x-team-data) | Team data API |
 | [emote_web](https://github.com/zikoBoss/emote_web) | Emote website (445 emotes) |
 
-## 🚀 Other projects
+## ★ Other projects
 
 - **TeleManager** — Android-first cloud virtual file manager using Telegram (TDLib) as storage. Flutter / Dart + Kotlin, TM-Core independent of Telegram.
 - **XCT Platform** — official XCT team platform (Payload CMS + Postgres), in development.
