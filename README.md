@@ -1,6 +1,6 @@
 # Hi, I'm ZikoBoss 👋
 
-**Joni — Zakaria Hannouch — builder of Free Fire tools for Team XCT, from Morocco.**
+**● — Zakaria  — builder of Free Fire tools for Team XCT, from Morocco.**
 
 I build fast, practical tools for players: outfit & banner image generators, emote APIs, icon proxies, ban checks, and team data — plus TeleManager, an Android cloud file manager powered by Telegram.
 
