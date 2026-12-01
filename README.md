@@ -1,6 +1,6 @@
-# Hi, I'm ZikoBoss 👋
+![ZikoBoss banner](https://capsule-render.vercel.app/api?type=waving&color=0:e10600,50:ff2a23,100:000000&height=220&section=header&text=Hi%20%F0%9F%91%8B%20I%27m%20ZikoBoss&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Free%20Fire%20Tools%20Builder%20%7C%20Team%20XCT%20%7C%20TeleManager&descAlignY=60&descSize=18)
 
-**● — Zakaria  — builder of Free Fire tools for Team XCT, from Morocco.**
+**● — Zakaria — builder of Free Fire tools for Team XCT, from Morocco.**
 
 I build fast, practical tools for players: outfit & banner image generators, emote APIs, icon proxies, ban checks, and team data — plus TeleManager, an Android cloud file manager powered by Telegram.
 
@@ -27,7 +27,7 @@ I build fast, practical tools for players: outfit & banner image generators, emo
 
 ## 🛠️ Tech
 
-Python · FastAPI · Flutter / Dart · Kotlin · TypeScript · Vercel · Railway · Postgres · Payload CMS
+[![My Skills](https://skillicons.dev/icons?i=py,fastapi,flutter,dart,kotlin,ts,nodejs,postgres,vercel,git&theme=dark)](https://skillicons.dev)
 
 ## 📊 Stats
 
