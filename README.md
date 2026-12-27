@@ -1,4 +1,4 @@
-![ziko banner](https://capsule-render.vercel.app/api?type=waving&color=0:E52B3A,50:ff2a23,100:000000&height=220&section=header&text=Hi%20%F0%9F%91%8B%20I%27m%20ziko&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=XCT%20Tools%2C%20Bots%20%26%20Servers%20%7C%20Free-tier%20first%2C%20tested%20live&descAlignY=60&descSize=18)
+![ziko banner](assets/banner.svg)
 
 **One of three equal members of the XCT team — no ranks, all equal.**
 I build tools, bots and the servers behind them. Free-tier first, exact costs, and nothing ships until it's tested live.
