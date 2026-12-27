@@ -3,7 +3,7 @@
 **One of three equal members of the XCT team — no ranks, all equal.**
 I build tools, bots and the servers behind them. Free-tier first, exact costs, and nothing ships until it's tested live.
 
-🌐 [zikoboss.me](https://zikoboss.me) · 🛠️ [xct.codes](https://xct.codes) · ✈️ [t.me/FZiko](https://t.me/FZiko)
+[![zikoboss.me](assets/badge-website.svg)](https://zikoboss.me) [![xct.codes](assets/badge-xct.svg)](https://xct.codes) [![Telegram](assets/badge-telegram.svg)](https://t.me/FZiko)
 
 ## 🔴 XCT — what we ship
 
@@ -37,6 +37,3 @@ Python · JavaScript / TypeScript · HTML / CSS · Kotlin · Android · Telegram
 
 > websites · bots · panels · APIs — deployed, tested live, kept running
 
-## 📊 GitHub
-
-![zikoBoss's GitHub stats](https://github-readme-stats.vercel.app/api?username=zikoBoss&show_icons=true&theme=dark&hide_border=true&title_color=E52B3A&icon_color=E52B3A)
