@@ -1,35 +1,42 @@
-![ZikoBoss banner](https://capsule-render.vercel.app/api?type=waving&color=0:e10600,50:ff2a23,100:000000&height=220&section=header&text=Hi%20%F0%9F%91%8B%20I%27m%20ZikoBoss&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Free%20Fire%20Tools%20Builder%20%7C%20Team%20XCT%20%7C%20TeleManager&descAlignY=60&descSize=18)
+![ziko banner](https://capsule-render.vercel.app/api?type=waving&color=0:E52B3A,50:ff2a23,100:000000&height=220&section=header&text=Hi%20%F0%9F%91%8B%20I%27m%20ziko&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=XCT%20Tools%2C%20Bots%20%26%20Servers%20%7C%20Free-tier%20first%2C%20tested%20live&descAlignY=60&descSize=18)
 
-**● — Zakaria — builder of Free Fire tools for Team XCT, from Morocco.**
+**One of three equal members of the XCT team — no ranks, all equal.**
+I build tools, bots and the servers behind them. Free-tier first, exact costs, and nothing ships until it's tested live.
 
-I build fast, practical tools for players: outfit & banner image generators, emote APIs, icon proxies, ban checks, and team data — plus TeleManager, an Android cloud file manager powered by Telegram.
+🌐 [zikoboss.me](https://zikoboss.me) · 🛠️ [xct.codes](https://xct.codes) · ✈️ [t.me/FZiko](https://t.me/FZiko)
 
-🌐 Website: [zikoboss.me](https://zikoboss.me)
-💬 Team site: [zikoboss.me/xct-xteam-website](https://zikoboss.me/xct-xteam-website/)
-✈️ Telegram: [t.me/FZiko](https://t.me/FZiko)
+## 🔴 XCT — what we ship
 
-## ○ XCT — Free Fire tools
-
-| Project | What it does |
+| Project | What it is |
 | --- | --- |
+| [XCT Voice](https://github.com/zikoBoss/XCT-Voice) | Android team voice & chat for the Free Fire lobby — your own guest account, keys stay on your phone |
+| [XCT Hub Board](https://github.com/zikoBoss/XCT-Hub-Board) | The XCT tools board behind [xct.codes](https://xct.codes) — Flask + SQLite, Sakuga VFX |
 | [banner-generator](https://github.com/zikoBoss/banner-generator) | Free Fire profile / banner image generator |
-| [xct-x-team-outfit](https://github.com/zikoBoss/xct-x-team-outfit) | Free Fire outfit image generator |
+| [Outfit-ziko](https://github.com/zikoBoss/Outfit-ziko) | Fast Free Fire outfit image generator |
 | [xct-xteam-icon](https://github.com/zikoBoss/xct-xteam-icon) | Free Fire icon proxy API — `<icon_name>.png` and `/item/<item_id>.png` |
-| [xct-emote-api](https://github.com/zikoBoss/xct-emote-api) | Free Fire emote API (Railway) |
-| [XCT_XTEAM_Check_banned](https://github.com/zikoBoss/XCT_XTEAM_Check_banned) | Ban check for XCT players |
-| [xct-x-team-data](https://github.com/zikoBoss/xct-x-team-data) | Team data API |
-| [emote_web](https://github.com/zikoBoss/emote_web) | Emote website (445 emotes) |
+| [XCT SOForensic](https://github.com/zikoBoss/XCT-SOForensic) | Static forensic triage for Android native libraries & ELF binaries — no dependencies, samples never executed |
+| [XCT Git Manager](https://github.com/zikoBoss/XCT-Git-Manager) | Android GitHub manager for large-file uploads and Release publishing |
 
-## ★ Other projects
+## 🚧 Building now
 
-- **TeleManager** — Android-first cloud virtual file manager using Telegram (TDLib) as storage. Flutter / Dart + Kotlin, TM-Core independent of Telegram.
-- **XCT Platform** — official XCT team platform (Payload CMS + Postgres), in development.
+- **XCT Hosting** — Pterodactyl panel + Telegram bot + Mini App, so anyone can run a server from their phone.
+- **ColliderCommon / XCT UGC Unity** — server-side Unity bundle tooling for approved developers: shrink collisions, extract models, pick game-server bots without rebuilding bundles.
+- **FF MCP** — an AI teammate present in the Free Fire lobby: real chat and live voice, lobby only, no gameplay.
+- **XCT Patch** — patch manager and landing/API for XCT tools.
+- **TeleManager** — Android cloud file manager over Telegram/TDLib (paused, baseline kept).
 
-## 🛠️ Tech
+## 🧰 Stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,fastapi,flutter,dart,kotlin,ts,nodejs,postgres,vercel,git&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,fastapi,js,ts,html,css,kotlin,unity,nodejs,vercel,git&theme=dark)](https://skillicons.dev)
 
-## 📊 Stats
+Python · JavaScript / TypeScript · HTML / CSS · Kotlin · Android · Telegram Bots & Mini Apps · Unity / UGC
 
-![ZikoBoss's GitHub stats](https://github-readme-stats.vercel.app/api?username=zikoBoss&show_icons=true&theme=dark&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zikoBoss&layout=compact&theme=dark&hide_border=true)
+**Hosting, tried them all:** Vercel · Render · Railway · AWS · Oracle Cloud · Azure · Scaleway · Sillydev · Solare · GitHub Pages · Cloudflare · Pterodactyl · VPS / Linux
+
+**Data:** SQLite (WAL) · Turso (libSQL) · AWS DynamoDB · SQLAlchemy
+
+> websites · bots · panels · APIs — deployed, tested live, kept running
+
+## 📊 GitHub
+
+![zikoBoss's GitHub stats](https://github-readme-stats.vercel.app/api?username=zikoBoss&show_icons=true&theme=dark&hide_border=true&title_color=E52B3A&icon_color=E52B3A)
